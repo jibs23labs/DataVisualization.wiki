@@ -6,6 +6,8 @@ The main objective of this survey was to find out voter perception on specific g
 and the rated performance of our Government on those issues.<br />
 **Duration**<br />
 The survey was conducted during December 2013 to February 2014, prior to the Lok Sabha elections. 
+**Objective**
+The key objective of this perception assessment is to provide an improved understanding of the important expectations of voters from the Government and how they assess its performance. 
 
 **Methodology**<br />
 The survey was done in the months of December, ‘13, January and February, ‘14. While a professional agency was hired to do
